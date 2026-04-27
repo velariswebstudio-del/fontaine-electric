@@ -17,7 +17,7 @@ const testimonials = [
     title: 'Principal',
     org: 'Seven Oaks School Division',
     quote:
-      'We've worked with Fontaine on multiple school builds over the past 15 years. They understand the unique security and communication needs of educational facilities, and the quality of their work speaks for itself.',
+      "We've worked with Fontaine on multiple school builds over the past 15 years. They understand the unique security and communication needs of educational facilities, and the quality of their work speaks for itself.",
     stars: 5,
   },
   {
@@ -25,7 +25,7 @@ const testimonials = [
     title: 'VP Construction',
     org: 'Westgate Developments Inc.',
     quote:
-      'When you need a single contractor who can handle everything from panel design to CCTV commissioning, Fontaine Electric is the answer. They've saved us significant coordination costs on three commercial projects.',
+      "When you need a single contractor who can handle everything from panel design to CCTV commissioning, Fontaine Electric is the answer. They've saved us significant coordination costs on three commercial projects.",
     stars: 5,
   },
   {
@@ -33,7 +33,7 @@ const testimonials = [
     title: 'Property Manager',
     org: 'Manitoba Housing Authority',
     quote:
-      'Reliable, professional, and knowledgeable. Their maintenance team keeps our buildings' safety systems running without interruption. I wouldn't trust this work to anyone else.',
+      "Reliable, professional, and knowledgeable. Their maintenance team keeps our buildings' safety systems running without interruption. I wouldn't trust this work to anyone else.",
     stars: 5,
   },
   {
